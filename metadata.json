@@ -1,0 +1,5 @@
+{
+  "name": "TaskFlow Todo App",
+  "description": "A modern and responsive todo application built with React, TypeScript, and Tailwind CSS. It allows users to create, read, update, and delete tasks, with features like priority, status, and due dates. Includes an AI-powered description generator using the Gemini API.",
+  "requestFramePermissions": []
+}
